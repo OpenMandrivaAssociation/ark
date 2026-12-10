@@ -74,7 +74,6 @@ environment.
 %{_datadir}/config.kcfg/ark.kcfg
 %{_datadir}/icons/*/*/apps/ark.*
 %{_mandir}/man1/ark.1*
-%{_sysconfdir}/xdg/arkrc
 %{_datadir}/kconf_update/ark_move_dirhistory_to_state_config.py
 %{_datadir}/kconf_update/ark_move_dirhistory_to_state_config.upd
 %{_libdir}/libkerfuffle.so*
